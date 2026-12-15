@@ -67,15 +67,6 @@ export const PartnersPage: React.FC = () => {
           'Operação portuária e movimentação de contentores em Angola',
           'Port operation and container handling in Angola'
         )}
-        action={
-          <Link
-            to="/gestao"
-            className="inline-flex items-center gap-2 px-5 py-2.5 text-xs font-bold uppercase tracking-wider border border-white/30 bg-[#0B1728]/50 text-white hover:border-[#C6A15B] hover:text-[#C6A15B] transition-colors whitespace-nowrap"
-          >
-            <Plus className="w-4 h-4" aria-hidden="true" />
-            {t('Gerir Logótipos Oficiais', 'Manage Official Logos')}
-          </Link>
-        }
       />
 
       {/* Official Partner Logos Grid (if populated) or Structured Ecosystem */}

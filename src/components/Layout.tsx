@@ -422,9 +422,6 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
               {t('Todos os direitos reservados.', 'All rights reserved.')}
             </p>
             <div className="flex items-center gap-6">
-              <Link to="/gestao" className="hover:text-[#C6A15B] transition-colors">
-                {t('Gestão de Parceiros e Portfólio', 'Partners & Portfolio Manager')}
-              </Link>
               <Link to="/solicitar-cotacao" className="hover:text-[#C6A15B] transition-colors">
                 {t('Solicitar Cotação', 'Request Quote')}
               </Link>

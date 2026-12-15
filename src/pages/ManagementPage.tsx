@@ -61,6 +61,25 @@ type ManagementTab = 'partners' | 'portfolio' | 'quotes' | 'social' | 'feedback'
 export const ManagementPage: React.FC = () => {
   const { t } = useLanguage();
 
+  const [authorized, setAuthorized] = useState(() => {
+    if (typeof window === 'undefined') return false;
+    const params = new URLSearchParams(window.location.search);
+    return params.get('key') === 'chinza-admin-2026' || sessionStorage.getItem('chinza_admin_auth') === 'true';
+  });
+  const [pinInput, setPinInput] = useState('');
+  const [authError, setAuthError] = useState(false);
+
+  const handleAuthorize = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (pinInput.trim() === '2026' || pinInput.trim() === 'chinza-admin-2026') {
+      sessionStorage.setItem('chinza_admin_auth', 'true');
+      setAuthorized(true);
+      setAuthError(false);
+    } else {
+      setAuthError(true);
+    }
+  };
+
   const [activeTab, setActiveTab] = useState<ManagementTab>('partners');
   const [partners, setPartners] = useState<PartnerItem[]>(() => loadPartners());
   const [portfolio, setPortfolio] = useState<PortfolioItem[]>(() => loadPortfolioItems());
@@ -81,6 +100,55 @@ export const ManagementPage: React.FC = () => {
 
   const [submitting, setSubmitting] = useState(false);
   const [feedback, setFeedback] = useState<string | null>(null);
+
+  if (!authorized) {
+    return (
+      <div className="min-h-[70vh] bg-[#0B1728] text-white flex items-center justify-center px-4 py-20">
+        <div className="max-w-md w-full bg-[#172B45] border border-white/20 p-8 space-y-6 shadow-2xl">
+          <div className="space-y-2 text-center">
+            <h1 className="text-2xl font-bold text-white">
+              {t('Área de Administração Restrita', 'Restricted Administration Area')}
+            </h1>
+            <p className="text-sm text-slate-300">
+              {t(
+                'Introduza o PIN ou chave de segurança para gerir logótipos e dados da CHINZA.',
+                'Enter security PIN or key to manage CHINZA logos and records.'
+              )}
+            </p>
+          </div>
+
+          <form onSubmit={handleAuthorize} className="space-y-4">
+            <div>
+              <label className="block text-xs font-bold uppercase tracking-wider text-[#C6A15B] mb-1">
+                {t('PIN de Segurança / Chave', 'Security PIN / Key')}
+              </label>
+              <input
+                type="password"
+                required
+                value={pinInput}
+                onChange={(e) => setPinInput(e.target.value)}
+                placeholder="••••"
+                className="w-full px-4 py-3 bg-[#0B1728] border border-white/30 text-white text-center tracking-widest text-lg"
+              />
+            </div>
+
+            {authError && (
+              <p className="text-xs text-red-400 text-center font-semibold">
+                {t('PIN ou chave inválida. Tente novamente.', 'Invalid PIN or key. Please try again.')}
+              </p>
+            )}
+
+            <button
+              type="submit"
+              className="w-full py-3.5 text-xs font-bold uppercase tracking-wider bg-[#C6A15B] text-[#0B1728] hover:bg-[#B38D47] transition-colors cursor-pointer"
+            >
+              {t('Desbloquear Administração', 'Unlock Administration')}
+            </button>
+          </form>
+        </div>
+      </div>
+    );
+  }
 
   useEffect(() => {
     let active = true;

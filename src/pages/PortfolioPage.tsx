@@ -62,15 +62,6 @@ export const PortfolioPage: React.FC = () => {
           'Operações industriais e mineiras em Angola',
           'Industrial and mining operations in Angola'
         )}
-        action={
-          <Link
-            to="/gestao"
-            className="inline-flex items-center gap-2 px-5 py-2.5 text-xs font-bold uppercase tracking-wider border border-white/30 bg-[#0B1728]/50 text-white hover:border-[#C6A15B] hover:text-[#C6A15B] transition-colors whitespace-nowrap"
-          >
-            <Plus className="w-4 h-4" aria-hidden="true" />
-            {t('Adicionar / Gerir Itens', 'Add / Manage Items')}
-          </Link>
-        }
       />
 
       <section className="bg-[#F3F5F7] py-16 md:py-20">

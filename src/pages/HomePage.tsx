@@ -1023,12 +1023,6 @@ export const HomePage: React.FC = () => {
                 >
                   {t('Tornar-se Fornecedor', 'Become a Supplier')}
                 </Link>
-                <Link
-                  to="/gestao"
-                  className="px-5 py-2.5 text-xs font-bold uppercase tracking-wider border border-[#0B1728]/25 text-[#0B1728] hover:border-[#C6A15B] transition-colors whitespace-nowrap"
-                >
-                  {t('Gerir Logótipos', 'Manage Logos')}
-                </Link>
               </div>
             </div>
           </Reveal>
