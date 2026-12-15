@@ -1,0 +1,92 @@
+[
+  {
+    "id": "cap-equipamentos",
+    "category": "equipamentos",
+    "title": {
+      "pt": "Fornecimento de Equipamentos & Sobressalentes Técnicos",
+      "en": "Equipment & Technical Spare Parts Supply"
+    },
+    "description": {
+      "pt": "Aquisição e entrega de válvulas industriais, bombas, compressores, componentes hidráulicos e peças OEM para manutenção de unidades operacionais em Angola.",
+      "en": "Acquisition and delivery of industrial valves, pumps, compressors, hydraulic components, and OEM parts for operational plant maintenance in Angola."
+    },
+    "scopeNote": {
+      "pt": "Capacidade Operacional · Especificação OEM",
+      "en": "Operational Capability · OEM Specification"
+    },
+    "image": "/src/assets/images/industrial_equipment_angola_1795176442104.jpg",
+    "isCapabilityTemplate": true
+  },
+  {
+    "id": "cap-procurement",
+    "category": "procurement",
+    "title": {
+      "pt": "Estruturação de Processos de Procurement Estratégico",
+      "en": "Strategic Procurement Process Structuring"
+    },
+    "description": {
+      "pt": "Gestão integrada de consultas internacionais, análise comparativa técnico-comercial e coordenação de encomendas multi-fornecedor para operações industriais.",
+      "en": "Integrated management of international RFQs, technical-commercial bid comparisons, and multi-vendor order coordination for industrial operations."
+    },
+    "scopeNote": {
+      "pt": "Capacidade Operacional · Sourcing Global",
+      "en": "Operational Capability · Global Sourcing"
+    },
+    "image": "/src/assets/images/about_procurement_angola_1795176443126.jpg",
+    "isCapabilityTemplate": true
+  },
+  {
+    "id": "cap-logistica",
+    "category": "logistica",
+    "title": {
+      "pt": "Coordenação Logística Multimodal & Armazenagem",
+      "en": "Multimodal Logistics & Warehousing Coordination"
+    },
+    "description": {
+      "pt": "Planeamento e controlo de operações de transporte marítimo, aéreo e rodoviário, consolidação de mercadorias e distribuição até ao destino final em Angola.",
+      "en": "Planning and control of ocean, air, and road freight operations, cargo consolidation, and final-mile industrial delivery in Angola."
+    },
+    "scopeNote": {
+      "pt": "Capacidade Operacional · Cobertura Nacional & Internacional",
+      "en": "Operational Capability · National & International Reach"
+    },
+    "image": "/src/assets/images/logistics_warehouse_angola_1795176443473.jpg",
+    "isCapabilityTemplate": true
+  },
+  {
+    "id": "cap-importacao",
+    "category": "importacao-exportacao",
+    "title": {
+      "pt": "Gestão Documental de Importação, Exportação & Aduana",
+      "en": "Import, Export & Customs Documentary Management"
+    },
+    "description": {
+      "pt": "Preparação e validação de processos de comércio externo, acompanhamento de embarques portuários e coordenação do desembaraço aduaneiro.",
+      "en": "Preparation and validation of foreign trade files, port shipment tracking, and customs clearance coordination."
+    },
+    "scopeNote": {
+      "pt": "Capacidade Operacional · Comércio Externo",
+      "en": "Operational Capability · Foreign Trade"
+    },
+    "image": "/src/assets/images/maritime_cargo_angola_1795176442586.jpg",
+    "isCapabilityTemplate": true
+  },
+  {
+    "id": "cap-distribuicao",
+    "category": "distribuicao-industrial",
+    "title": {
+      "pt": "Abastecimento de Maquinaria, Ferramentas e Materiais Industriais",
+      "en": "Supply of Machinery, Tools & Industrial Materials"
+    },
+    "description": {
+      "pt": "Distribuição técnica de equipamentos de estaleiro, ferramentas profissionais, material eléctrico e EPIs para os sectores de energia, construção e mineração.",
+      "en": "Technical distribution of site machinery, professional tools, electrical materials, and PPE for energy, construction, and mining."
+    },
+    "scopeNote": {
+      "pt": "Capacidade Operacional · Distribuição Técnica",
+      "en": "Operational Capability · Technical Distribution"
+    },
+    "image": "/src/assets/images/mining_infrastructure_angola_1795176443063.jpg",
+    "isCapabilityTemplate": true
+  }
+]

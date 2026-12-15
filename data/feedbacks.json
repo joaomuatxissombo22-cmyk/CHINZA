@@ -1,0 +1,38 @@
+[
+  {
+    "id": "fb-init-1",
+    "name": "Eng.º Carlos Domingos",
+    "company": "Operações Petrolíferas · Soyo, Zaire",
+    "service": "PROCUREMENT",
+    "rating": 5,
+    "comment": "Excelente capacidade de resposta na aquisição de componentes técnicos e sobressalentes industriais. A conformidade documental e o cumprimento dos prazos de entrega fizeram a diferença na nossa operação.",
+    "createdAt": "2026-10-18T10:30:00.000Z"
+  },
+  {
+    "id": "fb-init-2",
+    "name": "Dra. Mariana Ferreira",
+    "company": "Gestão de Compras & Contratos · Luanda",
+    "service": "STRATEGIC SOURCING",
+    "rating": 5,
+    "comment": "A identificação de fabricantes internacionais qualificados e a comparabilidade rigorosa das propostas permitiram-nos reduzir custos de aquisição sem comprometer as especificações técnicas.",
+    "createdAt": "2026-10-29T14:15:00.000Z"
+  },
+  {
+    "id": "fb-init-3",
+    "name": "António Manuel Kiala",
+    "company": "Coordenação Logística Mineira · Lunda Sul",
+    "service": "LOGÍSTICA INTEGRADA",
+    "rating": 5,
+    "comment": "Coordenação eficiente do transporte e entrega de equipamentos pesados em zona remota. Comunicação permanente desde o embarque até à recepção no estaleiro.",
+    "createdAt": "2026-11-06T09:45:00.000Z"
+  },
+  {
+    "id": "fb-init-4",
+    "name": "Eng.º Rui Baptista",
+    "company": "Infraestruturas & Construção Industrial · Benguela",
+    "service": "IMPORTAÇÃO E EXPORTAÇÃO",
+    "rating": 4,
+    "comment": "Acompanhamento sério em todo o processo de importação, consolidação de carga e desembaraço portuário. Uma parceira fiável para projectos industriais em Angola.",
+    "createdAt": "2026-11-14T16:20:00.000Z"
+  }
+]

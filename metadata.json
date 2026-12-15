@@ -1,0 +1,6 @@
+{
+  "name": "CHINZA Procurement & Supply Chain",
+  "description": "Plataforma institucional da CHINZA Luanda, Lda. — soluções estratégicas de procurement, strategic sourcing, supply chain management, importação, exportação, distribuição industrial e logística integrada em Angola.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
